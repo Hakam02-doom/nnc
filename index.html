@@ -52,10 +52,12 @@
 <main id="top">
 <!-- HERO -->
 <section class="hero">
+  <div class="rings">
   <div class="ring r1 L"><span class="glint"></span><div class="orbit" data-orbit="left"></div></div>
   <div class="ring r2 L"><span class="glint g2"></span></div><div class="ring r3 L"><span class="glint g3"></span></div>
   <div class="ring r1 R"><span class="glint"></span><div class="orbit" data-orbit="right"></div></div>
   <div class="ring r2 R"><span class="glint g2"></span></div><div class="ring r3 R"><span class="glint g3"></span></div>
+  </div>
   <div class="suds" id="suds"></div>
   <div class="fade"></div>
   <div class="hero-in">
@@ -322,9 +324,14 @@ $('#ind').innerHTML=[...ind,...ind].map(t=>`<div>${t}</div>`).join('');
 // projects slider
 const pt=$('#ptrack'),ps=$$('.proj');let pi=0;
 $('#pdots').innerHTML=ps.map((_,i)=>`<button aria-label="Slide ${i+1}"></button>`).join('');
-const pgo=i=>{pi=(i+ps.length)%ps.length;const w=ps[0].offsetWidth+20;pt.style.transform=`translateX(${-w*pi-ps[0].offsetWidth/2}px)`;ps.forEach((p,k)=>p.classList.toggle('on',k===pi));$$('#pdots button').forEach((b,k)=>b.classList.toggle('on',k===pi))};
+const mob=()=>innerWidth<=760;
+const gapOf=el=>parseFloat(getComputedStyle(el).columnGap)||0;
+// swipe left/right on touch screens
+const swipe=(el,prev,next)=>{let x0=null;el.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});el.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)(dx<0?next:prev)();x0=null})};
+const pgo=i=>{pi=(i+ps.length)%ps.length;const cw=ps[0].offsetWidth,w=cw+gapOf(pt);pt.style.transform=`translateX(${mob()?-w*pi:-w*pi-cw/2}px)`;ps.forEach((p,k)=>p.classList.toggle('on',k===pi));$$('#pdots button').forEach((b,k)=>b.classList.toggle('on',k===pi))};
 $$('#pdots button').forEach((b,i)=>b.onclick=()=>{pgo(i);clearInterval(pT);pT=setInterval(()=>pgo(pi+1),4500)});
 let pT=setInterval(()=>pgo(pi+1),4500);pgo(0);addEventListener('resize',()=>pgo(pi));
+swipe($('.slider'),()=>{pgo(pi-1);clearInterval(pT);pT=setInterval(()=>pgo(pi+1),4500)},()=>{pgo(pi+1);clearInterval(pT);pT=setInterval(()=>pgo(pi+1),4500)});
 
 // testimonials
 const rv=[["Called in the evening, Dipika came the next morning and did the most amazing job. My apartment looks like a new place!","Kareen Cook"],
@@ -335,8 +342,10 @@ const rv=[["Called in the evening, Dipika came the next morning and did the most
 ["Amrin is great! She cleans thoroughly and speedy. Very happy with the service. Will continue to use.","Hal Ab"]];
 const tt=$('#ttrack');tt.innerHTML=rv.map(r=>`<div class="t-card wrap"><div class="in"><p class="h4">${r[0]}</p><div class="t-foot"><span class="face"><img src="assets/img/google.svg" alt="Google"></span><span>${r[1]}</span><span class="p">- Google review</span><img class="stars" src="assets/ui/stars.svg" alt="5 stars"></div></div></div>`).join('');
 const tc=$$('.t-card');let ti=0;
-const tgo=i=>{ti=(i+tc.length)%tc.length;const w=tc[0].offsetWidth+40;const two=innerWidth>1300;tt.style.transform=`translateX(${two?-w*ti-w+20:-w*ti-tc[0].offsetWidth/2}px)`;tc.forEach((c,k)=>c.classList.toggle('on',two?(k===ti||k===ti+1):k===ti))};
-$('#tprev').onclick=()=>tgo(ti-1);$('#tnext').onclick=()=>tgo(Math.min(ti+1,tc.length-(innerWidth>1300?2:1)));tgo(0);addEventListener('resize',()=>tgo(ti));
+const tgo=i=>{ti=(i+tc.length)%tc.length;const cw=tc[0].offsetWidth,w=cw+gapOf(tt);const two=innerWidth>1300;tt.style.transform=`translateX(${mob()?-w*ti:two?-w*ti-w+20:-w*ti-cw/2}px)`;tc.forEach((c,k)=>c.classList.toggle('on',two?(k===ti||k===ti+1):k===ti))};
+const tLast=()=>tc.length-(innerWidth>1300?2:1);
+$('#tprev').onclick=()=>tgo(Math.max(ti-1,0));$('#tnext').onclick=()=>tgo(Math.min(ti+1,tLast()));tgo(0);addEventListener('resize',()=>tgo(Math.min(ti,tLast())));
+swipe($('.t-view'),()=>tgo(Math.max(ti-1,0)),()=>tgo(Math.min(ti+1,tLast())));
 
 // FAQ accordion
 $$('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('open');$$('.qa').forEach(x=>x.classList.remove('open'));if(!o)q.classList.add('open')});
