@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeatNest Cleaners – House Cleaning Service in London</title>
+<meta name="description" content="Reliable, affordable house, deep, end of tenancy, office and commercial cleaning across London by vetted, insured cleaners. From £15 per hour.">
+<link rel="icon" href="assets/img/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- cleaning icon set for the orbit chips -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-spray" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round"><path d="M14 16h12v18a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2V16Z"/><path d="M16 16v-4h8v4M18 12V8h8l4 3h-6"/><path d="M14 24h12" stroke="#582DAE"/><path d="M33 7h1M33 11h2M33 15h1" stroke="#582DAE" stroke-linecap="round"/></symbol>
+    <symbol id="i-broom" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M28 5 20 19"/><path d="M15 18l10 5-3 12c-4 1-11-2-14-6l7-11Z" fill="#E9E1FA"/><path d="M12 28l6 3M14 24l7 3" stroke="#582DAE"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round"><path d="M17 6c1 7 3 9 10 10-7 1-9 3-10 10-1-7-3-9-10-10 7-1 9-3 10-10Z" fill="#FFBD59"/><path d="M30 24c.5 3 1.5 4 4.5 4.5-3 .5-4 1.5-4.5 4.5-.5-3-1.5-4-4.5-4.5 3-.5 4-1.5 4.5-4.5Z" stroke="#582DAE"/></symbol>
+    <symbol id="i-house" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round"><path d="M7 19 20 8l13 11"/><path d="M10 17v16h20V17"/><path d="M17 33v-8h6v8" stroke="#582DAE"/></symbol>
+    <symbol id="i-bucket" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round"><path d="M9 15h22l-3 19H12L9 15Z"/><path d="M12 15c0-6 16-6 16 0"/><path d="M12 22h16" stroke="#582DAE"/><circle cx="29" cy="8" r="2" stroke="#582DAE"/><circle cx="33" cy="12" r="1.3" stroke="#582DAE"/></symbol>
+    <symbol id="i-glove" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14 34V18l-4-5a2 2 0 0 1 3-3l3 3V8a2 2 0 0 1 4 0v8-10a2 2 0 0 1 4 0v10-8a2 2 0 0 1 4 0v10-6a2 2 0 0 1 4 0v10c0 6-3 10-8 12v3H14Z" fill="#E9E1FA"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M32 8C18 8 9 14 9 25c0 3 1 5 2 6 2-9 8-15 14-17"/><path d="M11 31c12 0 20-8 21-23" stroke="#582DAE"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 5 8 10v9c0 8 5 14 12 16 7-2 12-8 12-16v-9L20 5Z"/><path d="m14 20 4 4 8-8" stroke="#582DAE"/></symbol>
+    <symbol id="i-key" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="14" cy="26" r="7"/><path d="m19 21 13-13M27 13l4 4M24 16l3 3" stroke="#582DAE"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M20 12v8l5 4" stroke="#582DAE"/></symbol>
+    <symbol id="i-vacuum" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M26 6v16"/><rect x="17" y="22" width="16" height="10" rx="5"/><circle cx="21" cy="33" r="2" stroke="#582DAE"/><circle cx="29" cy="33" r="2" stroke="#582DAE"/><path d="M26 6h-6M7 33h8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 40 40" fill="none" stroke="#060612" stroke-width="2" stroke-linejoin="round"><path d="m20 7 4 8.5 9 1.2-6.6 6.3 1.7 9L20 27.6 11.9 32l1.7-9L7 16.7l9-1.2L20 7Z" fill="#FFBD59"/></symbol>
+    <!-- smooth duotone set for the hero bubbles (purple #582DAE, lavender #B9A3EE, gold #FFBD59) -->
+    <symbol id="b-spray" viewBox="0 0 48 48"><g transform="translate(-2.5 1)"><path d="M14 7h12a3 3 0 0 1 3 3v3H14z" fill="#582DAE"/><rect x="29" y="8" width="6" height="4" rx="2" fill="#582DAE"/><circle cx="39.5" cy="7" r="1.7" fill="#FFBD59"/><circle cx="42" cy="11.5" r="1.7" fill="#FFBD59"/><circle cx="39.5" cy="16" r="1.7" fill="#FFBD59"/><rect x="16" y="13" width="10" height="6" rx="1.5" fill="#7B4FD0"/><rect x="11" y="18" width="20" height="23" rx="6" fill="#582DAE"/><rect x="15" y="25" width="12" height="9" rx="2.5" fill="#fff" opacity=".92"/><path d="M18 29.5h6" stroke="#FFBD59" stroke-width="2.2" stroke-linecap="round"/></g></symbol>
+    <symbol id="b-sparkle" viewBox="0 0 48 48"><path d="M21 9Q22.6 23.4 37 25Q22.6 26.6 21 41Q19.4 26.6 5 25Q19.4 23.4 21 9Z" fill="#582DAE"/><path d="M35 5Q35.8 11.2 42 12Q35.8 12.8 35 19Q34.2 12.8 28 12Q34.2 11.2 35 5Z" fill="#FFBD59"/><path d="M37 31Q37.5 34.5 41 35Q37.5 35.5 37 39Q36.5 35.5 33 35Q36.5 34.5 37 31Z" fill="#B9A3EE"/></symbol>
+    <symbol id="b-home" viewBox="0 0 48 48"><rect x="31" y="10" width="4.5" height="8" rx="1" fill="#7B4FD0"/><rect x="11" y="21" width="26" height="20" rx="3.5" fill="#582DAE"/><path d="M7 23.5 24 9.5l17 14" fill="none" stroke="#582DAE" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="29" width="8" height="12" rx="2" fill="#FFBD59"/><circle cx="25.8" cy="35" r=".9" fill="#582DAE"/></symbol>
+    <symbol id="b-bucket" viewBox="0 0 48 48"><path d="M13 18C13 8 35 8 35 18" fill="none" stroke="#B9A3EE" stroke-width="2.6" stroke-linecap="round"/><path d="M11.5 19h25l-2.9 19.4A3 3 0 0 1 30.6 41H17.4a3 3 0 0 1-3-2.6Z" fill="#582DAE"/><rect x="9" y="16" width="30" height="5" rx="2.5" fill="#7B4FD0"/><path d="M13.6 27.5h20.8" stroke="#FFBD59" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="11.5" r="3.2" fill="#fff" stroke="#B9A3EE" stroke-width="1.5"/><circle cx="27.5" cy="9.5" r="2.2" fill="#fff" stroke="#B9A3EE" stroke-width="1.5"/></symbol>
+    <symbol id="b-mop" viewBox="0 0 48 48"><path d="M33 6 22.5 29.5" stroke="#7B4FD0" stroke-width="3.2" stroke-linecap="round"/><path d="M13 29h19a2 2 0 0 1 2 2v2.5H11V31a2 2 0 0 1 2-2Z" fill="#582DAE"/><path d="M10.5 33.5h24l2 7.2a1 1 0 0 1-1 1.3H9.5a1 1 0 0 1-1-1.3Z" fill="#B9A3EE"/><path d="M15 36v4M20 36v4M25 36v4M30 36v4" stroke="#582DAE" stroke-width="1.6" stroke-linecap="round" opacity=".45"/><path d="M39 16Q39.6 20.4 44 21Q39.6 21.6 39 26Q38.4 21.6 34 21Q38.4 20.4 39 16Z" fill="#FFBD59"/></symbol>
+    <symbol id="b-sponge" viewBox="0 0 48 48"><circle cx="15" cy="9.5" r="3" fill="#fff" stroke="#B9A3EE" stroke-width="1.5"/><circle cx="22" cy="7" r="1.9" fill="#fff" stroke="#B9A3EE" stroke-width="1.5"/><rect x="8" y="15" width="32" height="9" rx="4.5" fill="#582DAE"/><rect x="8" y="20" width="32" height="18" rx="5.5" fill="#FFBD59"/><circle cx="15" cy="28" r="1.8" fill="#E39A2E"/><circle cx="22.5" cy="32" r="1.6" fill="#E39A2E"/><circle cx="30" cy="27" r="1.9" fill="#E39A2E"/><circle cx="34.5" cy="32.5" r="1.4" fill="#E39A2E"/></symbol>
+    <symbol id="b-leaf" viewBox="0 0 48 48"><path d="M39 9C22 9 10 17 10 30c0 3.2 1 5.8 2.6 7.8C21 38 39 31 39 9Z" fill="#582DAE"/><path d="M14 37.5C19.5 29 26 22.5 33 16.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M37 30Q37.6 34.4 42 35Q37.6 35.6 37 40Q36.4 35.6 32 35Q36.4 34.4 37 30Z" fill="#FFBD59"/></symbol>
+    <symbol id="b-shield" viewBox="0 0 48 48"><path d="M24 6.5 38.5 12v10.5c0 9.3-6.2 16.5-14.5 19.5C15.7 39 9.5 31.8 9.5 22.5V12Z" fill="#582DAE"/><path d="M24 6.5 38.5 12v10.5c0 9.3-6.2 16.5-14.5 19.5Z" fill="#7B4FD0" opacity=".55"/><path d="m17.5 24 4.6 4.6 8.6-9.2" fill="none" stroke="#FFBD59" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="chev" viewBox="0 0 8 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m2 1.5 4 3.5-4 3.5"/></symbol>
+  </defs>
+</svg>
+
+<!-- floating nav -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="NeatNest Cleaners home"><img class="mk" src="assets/img/logo-mark.png" alt=""><span class="wm"><b>NeatNest</b><small>Cleaners</small></span></a>
+  <button class="menu" aria-label="Menu" id="menuBtn"><span class="burger"></span></button>
+  <div class="cta"><a class="btn btn-dark btn-sm" href="#contact"><span data-t="Book now">Book now</span></a></div>
+  <nav class="drop"><a href="#services">Services</a><a href="#work">Our work</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="ring r1 L"><span class="glint"></span><div class="orbit" data-orbit="left"></div></div>
+  <div class="ring r2 L"><span class="glint g2"></span></div><div class="ring r3 L"><span class="glint g3"></span></div>
+  <div class="ring r1 R"><span class="glint"></span><div class="orbit" data-orbit="right"></div></div>
+  <div class="ring r2 R"><span class="glint g2"></span></div><div class="ring r3 R"><span class="glint g3"></span></div>
+  <div class="suds" id="suds"></div>
+  <div class="fade"></div>
+  <div class="hero-in">
+    <span class="boxed rv"><img src="assets/ui/br-l.svg" alt=""><span class="label">House cleaning · London</span><img src="assets/ui/br-r.svg" alt=""></span>
+    <h1 class="h1 rv">Bringing sparkle back to <span class="accent">homes</span></h1>
+    <p class="p rv">We clean London homes &amp; businesses with vetted, insured cleaners who leave every room spotless.</p>
+    <div class="hero-btns rv">
+      <div class="hero-note"><img src="assets/ui/hand-arrow.svg" alt=""><span class="hand typed">Get a free quote today</span></div>
+      <a class="btn btn-accent" href="#contact"><span data-t="Book a cleaning">Book a cleaning</span></a>
+      <a class="btn btn-dark" href="#services"><span data-t="View services">View services</span></a>
+    </div>
+    <div class="trusted rv"><span class="label">Trusted by <b>6,797+</b> London homes</span></div>
+    <div class="clients rv"><span>in2sports</span><span>Base Defence Gym</span><span>HOB SALONS</span><span>Forge Warehouse</span></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="work">
+  <div class="divider t"></div>
+  <div class="ticker one" id="tk1"></div>
+  <div class="ticker two" id="tk2"></div>
+  <div class="gal-ov"></div>
+  <div class="divider b"></div>
+  <div class="lens">
+    <div class="lens-c"><div class="lens-w">
+      <img class="lens-mk" src="assets/img/logo-mark.png" alt="NeatNest Cleaners">
+      <h2 class="h3">6,797+ Homes &amp; Jobs Done</h2>
+      <a class="btn btn-accent" href="https://www.neatnestcleaners.uk/gallery"><span data-t="See our work">See our work</span></a>
+    </div></div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="compare">
+  <p class="h3" id="cmpText">We know finding a cleaner you can trust is hard because few <span class="accent">truly deliver</span>.<br><br>So we made it simple <span class="accent">to compare</span> how we work <span class="toggle" aria-hidden="true"></span> versus what you usually get <span class="accent">in the market.</span></p>
+  <div class="cmp rv">
+    <div class="cmp-col them"><h3 class="h4">Other cleaners</h3><ul>
+      <li><svg><use href="#chev"/></svg>Hidden charges</li><li><svg><use href="#chev"/></svg>Unvetted, uninsured staff</li><li><svg><use href="#chev"/></svg>A new face every visit</li><li><svg><use href="#chev"/></svg>Rushed, surface-level cleans</li><li><svg><use href="#chev"/></svg>Hard to book or reach</li></ul></div>
+    <div class="cmp-col us"><h3 class="h4">NeatNest Cleaners</h3><ul>
+      <li><svg><use href="#chev"/></svg>Transparent pricing</li><li><svg><use href="#chev"/></svg>Vetted &amp; insured cleaners</li><li><svg><use href="#chev"/></svg>Same cleaner on request</li><li><svg><use href="#chev"/></svg>Thorough, room-by-room cleans</li><li><svg><use href="#chev"/></svg>Book online or by phone</li></ul></div>
+  </div>
+  <div class="proof rv">
+    <a class="btn btn-accent" href="https://www.neatnestcleaners.uk/about"><span data-t="Read our story">Read our story</span></a>
+    <div class="faces"><div class="faces-track">
+      <span class="face"><img src="assets/img/team-1.jpg" alt=""></span><span class="face"><img src="assets/img/team-3.jpg" alt=""></span><span class="face"><img src="assets/img/team-2.jpg" alt=""></span><span class="face"><img src="assets/img/team-4.jpg" alt=""></span><span class="face"><img src="assets/img/team-5.jpg" alt=""></span>
+      <span class="face"><img src="assets/img/team-1.jpg" alt=""></span><span class="face"><img src="assets/img/team-3.jpg" alt=""></span><span class="face"><img src="assets/img/team-2.jpg" alt=""></span><span class="face"><img src="assets/img/team-4.jpg" alt=""></span><span class="face"><img src="assets/img/team-5.jpg" alt=""></span>
+    </div></div>
+    <div class="rating"><div class="top"><img src="assets/ui/stars.svg" alt="5 stars"><span>5.0 on Google</span></div><p>Loved by <span class="accent">98+</span> happy clients</p></div>
+  </div>
+</section>
+
+<!-- ABOUT BENTO -->
+<section class="about">
+  <div class="bento wrap">
+    <div class="box b1 rv"><h3 class="h4">Happy clients</h3><p class="p">Every clean checked against your brief.</p><span class="label">Excellent</span>
+      <div class="emo" id="emo"><span><img src="assets/ui/face1.svg" alt=""></span><span><img src="assets/ui/face2.svg" alt=""></span><span><img src="assets/ui/face3.svg" alt=""></span><span><img src="assets/ui/face4.svg" alt=""></span><span class="on"><img src="assets/ui/face5.svg" alt=""></span></div></div>
+    <div class="box b2 rv">
+      <div class="ph" id="b2ph"><img class="on" src="assets/img/booking-img-2.jpg" alt="NeatNest cleaners in a kitchen"><img src="assets/img/booking-img-1.jpg" alt="NeatNest cleaners in an office"><img src="assets/img/image-07.jpg" alt="NeatNest cleaner wiping cabinets"></div>
+      <div class="txt"><span class="ic"><svg><use href="#i-shield"/></svg></span>
+        <div class="slide" id="b2tx"><h3 class="h4">Cleaners you can trust</h3><p class="p">Background-checked, trained and fully insured.</p></div></div>
+      <div class="arrows"><button aria-label="Previous" id="b2p"><img src="assets/ui/u1.svg" alt=""></button><button aria-label="Next" id="b2n"><img src="assets/ui/u2.svg" alt=""></button></div>
+    </div>
+    <div class="box b3 rv"><h3 class="h4">Need a clean?</h3><a class="btn btn-accent" href="#contact"><span data-t="Get a free quote">Get a free quote</span></a><p class="p">No obligation, just honest pricing.</p>
+      <div class="fan">
+        <figure style="left:20px;width:126px;height:126px;transform:rotate(-18deg)"><img src="assets/img/team-1.jpg" alt=""></figure>
+        <figure style="left:118px;width:113px;height:113px;transform:rotate(-8deg)"><img src="assets/img/team-3.jpg" alt=""></figure>
+        <figure style="left:208px;width:113px;height:113px;transform:rotate(-8deg)"><img src="assets/img/team-2.jpg" alt=""></figure>
+        <figure style="left:284px;width:121px;height:121px;transform:rotate(14deg)"><img src="assets/img/team-4.jpg" alt=""></figure>
+      </div></div>
+    <div class="box b4 rv"><h3 class="h4">Spotless, every visit</h3><p class="p">The standards we hold every clean to.</p>
+      <div class="gauges">
+        <div class="gauge"><div class="ring2"><svg viewBox="0 0 76 76"><circle class="bgc" cx="38" cy="38" r="38"/><circle class="fg" cx="38" cy="38" r="35" data-v="98"/></svg><b>98%</b></div><span class="label">Satisfied</span></div>
+        <div class="gauge big"><div class="ring2"><svg viewBox="0 0 76 76"><circle class="bgc" cx="38" cy="38" r="38"/><circle class="fg" cx="38" cy="38" r="35.5" data-v="100"/></svg><b>100%</b></div><span class="label">Vetted</span></div>
+        <div class="gauge"><div class="ring2"><svg viewBox="0 0 76 76"><circle class="bgc" cx="38" cy="38" r="38"/><circle class="fg" cx="38" cy="38" r="35" data-v="100"/></svg><b>7/7</b></div><span class="label">Days a week</span></div>
+      </div></div>
+    <a class="box b5 rv" href="https://www.neatnestcleaners.uk/gallery"><h3 class="h4">End of tenancy reset</h3><p class="sm">Inspection-ready &amp; checkout approved</p><div class="case"><img src="assets/img/ba-95.jpg" alt="Floor before and after an end of tenancy clean"><span>View case</span></div></a>
+    <div class="box b6 rv"><h3 class="h4">Spaces we clean</h3><div class="ind"><div class="ind-track label" id="ind"></div></div></div>
+    <div class="box b7 rv"><img src="assets/img/about-neatnest-1.jpg" alt="NeatNest cleaners at work"><div class="who"><div>NeatNest team</div><div class="label">Women-led &amp; local</div></div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="sv-left">
+    <span class="tagline label"><img src="assets/ui/br-l.svg" alt="">What we do<img src="assets/ui/br-r.svg" alt=""></span>
+    <h2 class="h2 rv">Cleaning built around how you live</h2>
+    <div class="row rv"><a class="btn btn-accent" href="#contact"><span data-t="Get started">Get started</span></a><div class="note"><img src="assets/ui/hand-arrow.svg" alt=""><span class="hand typed">Let’s get cleaning</span></div></div>
+  </div>
+  <div class="sv-right wrap">
+    <div class="svc rv"><div class="hd"><h3 class="h4">Domestic Cleaning</h3><span class="ic"><svg><use href="#i-house"/></svg></span></div><p class="p">From monthly maintenance to extensive seasonal cleaning, we help you keep your home looking and feeling new.</p><div class="pills"><span class="pill label">Weekly</span><span class="pill label">Fortnightly</span><span class="pill label">One-off</span></div></div>
+    <div class="svc rv"><div class="hd"><h3 class="h4">Deep &amp; End of Tenancy</h3><span class="ic"><svg><use href="#i-sparkle"/></svg></span></div><p class="p">Top-to-bottom resets that are inspection-ready and checkout approved.</p><div class="pills"><span class="pill label">Deep clean</span><span class="pill label">Checkout</span><span class="pill label">Carpets</span></div></div>
+    <div class="svc rv"><div class="hd"><h3 class="h4">Corporate &amp; Commercial</h3><span class="ic"><svg><use href="#i-bucket"/></svg></span></div><p class="p">Clean, organised, sanitary workplaces tailored to offices and businesses of every type across London.</p><div class="pills"><span class="pill label">Offices</span><span class="pill label">Gyms</span><span class="pill label">Salons</span></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+  <div class="ph-head">
+    <span class="tagline label"><img src="assets/ui/br-l.svg" alt="">Featured services<img src="assets/ui/br-r.svg" alt=""></span>
+    <h2 class="h2 rv">Every space,<br>cleaned with care</h2>
+    <div class="ph-note"><img src="assets/ui/hand-arrow.svg" alt=""><span class="hand typed">Where homes sparkle</span></div>
+  </div>
+  <div class="slider"><div class="track" id="ptrack">
+    <article class="proj"><div class="l"><h3 class="h3">Domestic Cleaning</h3><div class="meta"><div><span>Clients:</span> Families, couples &amp; flatmates</div><div><span>Scope:</span> Weekly, fortnightly or one-off</div></div><p class="p desc">From compact flats to large family homes, we tailor every clean to your lifestyle, schedule and budget.</p><a class="btn btn-accent" href="#contact"><span data-t="Book this clean">Book this clean</span></a></div><div class="r"><img src="assets/img/booking-img-2.jpg" alt="Domestic kitchen clean"></div></article>
+    <article class="proj"><div class="l"><h3 class="h3">End of Tenancy</h3><div class="meta"><div><span>Clients:</span> Tenants, landlords &amp; letting agents</div><div><span>Scope:</span> Deep clean + carpet cleaning</div></div><p class="p desc">Inspection-ready and checkout approved, with carpets refreshed from £50 when booked together.</p><a class="btn btn-accent" href="#contact"><span data-t="Book this clean">Book this clean</span></a></div><div class="r"><img src="assets/img/ba-100.jpg" alt="Shower mixer before and after"></div></article>
+    <article class="proj"><div class="l"><h3 class="h3">Corporate Cleaning</h3><div class="meta"><div><span>Clients:</span> Offices &amp; professional spaces</div><div><span>Scope:</span> Scheduled office cleaning</div></div><p class="p desc">A clean, organised, sanitary workplace so that every employee can be at their best.</p><a class="btn btn-accent" href="#contact"><span data-t="Book this clean">Book this clean</span></a></div><div class="r"><img src="assets/img/booking-img-1.jpg" alt="Office clean"></div></article>
+    <article class="proj"><div class="l"><h3 class="h3">Commercial Cleaning</h3><div class="meta"><div><span>Clients:</span> Gyms, salons &amp; retail</div><div><span>Scope:</span> Tailored to your operating hours</div></div><p class="p desc">Let us take care of the mess so you can concentrate on what counts.</p><a class="btn btn-accent" href="#contact"><span data-t="Book this clean">Book this clean</span></a></div><div class="r"><img src="assets/img/about-neatnest-1.jpg" alt="Commercial cleaning team"></div></article>
+  </div></div>
+  <div class="dots" id="pdots"></div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <span class="tagline label"><img src="assets/ui/br-l.svg" alt="">Pricing<img src="assets/ui/br-r.svg" alt=""></span>
+  <h2 class="h2 rv">A clean that fits</h2>
+  <div class="price-wrap wrap rv">
+    <div class="plan"><div class="top"><span class="label">Regular clean</span><div class="amt"><b>£15</b><span>/ hour</span></div><p class="p">Perfect for weekly, fortnightly or one-off upkeep.</p></div>
+      <ul><li><img src="assets/ui/check-d.svg" alt="">Weekly, fortnightly or one-off</li><li><img src="assets/ui/check-d.svg" alt="">Same cleaner on request</li><li><img src="assets/ui/check-d.svg" alt="">Eco-friendly supplies included</li><li><img src="assets/ui/check-d.svg" alt="">Vetted &amp; insured cleaners</li><li><img src="assets/ui/check-d.svg" alt="">No hidden charges</li></ul>
+      <a class="btn btn-accent" href="#contact"><span data-t="Get started">Get started</span></a><img class="deco" src="assets/ui/cleaner.svg" alt=""></div>
+    <div class="plan pop"><div class="top"><span class="label">Deep + Carpet</span><span class="badge">Popular</span><div class="amt"><b>£50</b><span>/ carpets from</span></div><p class="p">Best for end of tenancy, move-ins and move-outs.</p></div>
+      <ul><li><img src="assets/ui/check-w.svg" alt="">1 bed carpets — £50</li><li><img src="assets/ui/check-w.svg" alt="">2 bed carpets — £60</li><li><img src="assets/ui/check-w.svg" alt="">3 bed carpets — £70</li><li><img src="assets/ui/check-w.svg" alt="">Inspection-ready &amp; checkout approved</li><li><img src="assets/ui/check-w.svg" alt="">Landlord &amp; agent approved</li></ul>
+      <a class="btn btn-dark" href="#contact"><span data-t="Get started">Get started</span></a><img class="deco" src="assets/ui/fire.svg" alt=""></div>
+  </div>
+  <p class="p more">For offices and commercial premises needing a custom schedule.<br><a href="#contact">Contact us <svg width="8" height="10"><use href="#chev"/></svg></a></p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi" id="reviews">
+  <span class="tagline label"><img src="assets/ui/br-l.svg" alt="">Testimonials<img src="assets/ui/br-r.svg" alt=""></span>
+  <h2 class="h2 rv">What clients say</h2>
+  <div class="t-view"><div class="t-track" id="ttrack"></div></div>
+  <div class="t-nav"><button id="tprev" aria-label="Previous"><img src="assets/ui/u1.svg" alt=""></button><button id="tnext" aria-label="Next"><img src="assets/ui/u2.svg" alt=""></button></div>
+</section>
+
+<!-- BLOG -->
+<section class="blog">
+  <h2 class="h2 rv">Latest blog</h2>
+  <div class="blog-wrap wrap rv">
+    <a class="post big" href="https://www.neatnestcleaners.uk/blogs/benefits-of-end-of-tenancy-cleaning"><span class="label">End of tenancy</span><h3 class="h5">How end of tenancy cleaning protects your property</h3><p class="sm">Sep 6, 2025</p><div class="by"><span class="face"><img src="assets/img/logo-icon.png" alt=""></span>NeatNest Team</div><div class="pimg"><img src="assets/img/blog-1.jpg" alt=""></div></a>
+    <a class="post sml" href="https://www.neatnestcleaners.uk/blogs/benefits-of-deep-cleaning-services"><span class="label">Deep cleaning</span><h3 class="h5">Benefits of professional deep cleaning services</h3><p class="sm">Aug 22, 2025</p><div class="pimg"><img src="assets/img/blog-2.jpg" alt=""></div></a>
+    <a class="post sml" href="https://www.neatnestcleaners.uk/blogs/steam-carpet-cleaning-vs-dry-cleaning"><span class="label">Carpet care</span><h3 class="h5">Steam vs dry carpet cleaning: which is better?</h3><p class="sm">Jun 10, 2026</p><div class="pimg"><img src="assets/img/blog-3.jpg" alt=""></div></a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <span class="tagline label"><img src="assets/ui/br-l.svg" alt="">Got questions<img src="assets/ui/br-r.svg" alt=""></span>
+  <h2 class="h2 rv">We’ve got answers</h2>
+  <div class="faq-note"><span class="hand typed">Let’s clear things up</span><img src="assets/ui/hand-arrow.svg" alt=""></div>
+  <div class="faq-wrap wrap" id="faqs">
+    <div class="qa"><button><span class="h5">1. How do I book a cleaner with NeatNest?</span><i class="pm"></i></button><div class="ans"><div><p>You can book directly on our website or give us a call. Our team is always happy to assist.</p></div></div></div>
+    <div class="qa"><button><span class="h5">2. Do I need to be home during the clean?</span><i class="pm"></i></button><div class="ans"><div><p>Not at all! Many of our clients provide secure access instructions and come back to a fresh, clean home.</p></div></div></div>
+    <div class="qa"><button><span class="h5">3. What cleaning products do you use?</span><i class="pm"></i></button><div class="ans"><div><p>We bring our own eco-friendly and effective supplies unless you prefer we use your products.</p></div></div></div>
+    <div class="qa"><button><span class="h5">4. Can I request the same cleaner each time?</span><i class="pm"></i></button><div class="ans"><div><p>Absolutely. We strive for consistency and are happy to assign your preferred cleaner whenever possible.</p></div></div></div>
+    <div class="qa"><button><span class="h5">5. How much does a clean cost?</span><i class="pm"></i></button><div class="ans"><div><p>Flexible packages start from as low as £15 per hour with no hidden costs. Need something custom? Ask for a free, no-obligation quote.</p></div></div></div>
+    <div class="qa"><button><span class="h5">6. Which areas do you cover?</span><i class="pm"></i></button><div class="ans"><div><p>We serve East, West, North, North West, South and Central London, with offices in Stanmore and Stratford.</p></div></div></div>
+  </div>
+  <div class="still">
+    <div class="stack"><span class="face"><img src="assets/img/team-1.jpg" alt=""></span><span class="face"><img src="assets/img/team-3.jpg" alt=""></span><span class="face"><img src="assets/img/team-2.jpg" alt=""></span></div>
+    <h3 class="h4">Still have questions?</h3>
+    <a class="btn btn-accent" href="tel:+447360824413"><span data-t="Call us now">Call us now</span></a>
+  </div>
+</section>
+
+<!-- CTA + FOOTER -->
+<section class="bottom" id="contact">
+  <div class="deco-ring d1"><span class="glint"></span><div class="orbit" data-orbit="foot"></div></div>
+  <div class="deco-ring d2"></div>
+  <div class="cta-card rv">
+    <div class="cta-in">
+      <span class="vec v1"></span><span class="vec v2"></span>
+      <div class="cta-l"><span class="label">Ready to refresh your home?</span><h2 class="h2">Book your clean in minutes</h2><a class="btn btn-dark" href="https://www.neatnestcleaners.uk/booknow"><span data-t="Book now">Book now</span></a></div>
+      <div class="cta-r"><div class="wrap2">
+        <div class="avail"><i></i><span class="label">Available 7 days a week</span></div>
+        <div class="pair"><img src="assets/img/team-1.jpg" alt=""><span>+</span><b>You</b></div>
+        <h3 class="h4">Free, no-obligation quote</h3><p class="p">Tell us what you need — we’ll reply fast.</p>
+        <a class="btn btn-accent" href="tel:+447360824413"><span data-t="Call +44 7360 824413">Call +44 7360 824413</span></a>
+      </div></div>
+      <div class="cursor"><svg viewBox="0 0 88 40" fill="none"><path fill="#060612" d="m18.8 8.7-7.5 2.3a.4.4 0 0 0-.3.3l-2.3 7.5a.9.9 0 0 1-1.8 0L1 1.9A.9.9 0 0 1 2.2.8l16.6 6.1a.9.9 0 0 1 0 1.8Z"/><rect x="20" y="18" width="66" height="20" rx="10" fill="#060612"/><text x="53" y="31.5" fill="#fff" font-family="Geist,sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" text-anchor="middle">NEATNEST</text></svg></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="f-grid">
+      <div>
+        <a class="brand f-brand" href="#top" aria-label="NeatNest Cleaners home"><img class="mk" src="assets/img/logo-mark.png" alt=""><span class="wm"><b>NeatNest</b><small>Cleaners</small></span></a>
+        <p class="p">Where cleaning meets care &amp; sparkle across London.</p>
+        <p class="upd">Request a call back</p>
+        <form class="sub" id="sub"><input type="email" placeholder="Enter your email" aria-label="Email" required><button class="btn btn-accent" aria-label="Send"><img src="assets/ui/send.svg" alt=""></button></form>
+      </div>
+      <div><span class="label">Quick links</span>
+        <div class="links"><div><a class="cur" href="#top">Home</a><a href="https://www.neatnestcleaners.uk/about">About us</a><a href="#services">Services</a><a href="https://www.neatnestcleaners.uk/blogs">Blog</a></div><div><a href="https://www.neatnestcleaners.uk/contact">Contact us</a><a href="https://www.neatnestcleaners.uk/privacy-policy">Privacy Policy</a><a href="https://www.neatnestcleaners.uk/apply">Join our team</a></div></div></div>
+      <div class="touch"><span class="label">Get in touch</span>
+        <div style="margin-top:29px"><a href="tel:+447360824413">+44 7360 824413</a><a href="mailto:hello@neatnestcleaners.uk">hello@neatnestcleaners.uk</a><span>Stanmore, HA7 1GB<br>Stratford, E15 4QZ</span></div>
+        <div class="label">Follow us on</div>
+        <div class="social"><a href="https://www.facebook.com/people/Neatnest-Cleaners/61560821354409/" aria-label="Facebook"><img src="assets/ui/soc1.svg" alt=""></a><a href="https://www.instagram.com/neatnest_cleaners/" aria-label="Instagram"><img src="assets/ui/soc2.svg" alt=""></a><a href="https://www.linkedin.com/company/neatnest-cleaners/" aria-label="LinkedIn"><img src="assets/ui/linkedin.svg" alt="" style="filter:brightness(0) invert(1)"></a></div>
+      </div>
+    </div>
+    <div class="f-bot"><span class="p">© 2025 NeatNest Cleaners. All rights reserved</span><span>Making spaces <span class="accent">sparkle</span></span></div>
+    <div class="page-end"></div>
+  </footer>
+</section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+
+// nav menu
+$('#menuBtn').onclick=()=>$('#nav').classList.toggle('open');
+$$('.drop a').forEach(a=>a.onclick=()=>$('#nav').classList.remove('open'));
+
+// soap-bubble orbit: 12 bubbles per ring, every 30°, each carrying a cleaning icon
+const icons=['b-spray','b-sparkle','b-home','b-bucket','b-mop','b-sponge','b-leaf','b-shield'];
+const sizes=[64,56,70,58,66,54,68,60,64,56,70,58];
+$$('[data-orbit]').forEach((o,k)=>{for(let i=0;i<12;i++){const b=document.createElement('span');b.className='bubble';b.style.setProperty('--a',i*30+'deg');b.style.setProperty('--s',sizes[(i+k*5)%12]+'px');b.style.setProperty('--d',(3.2+((i*7+k)%5)*.45)+'s');b.style.setProperty('--dl',(-i*.37)+'s');
+  b.innerHTML=`<span class="bb"><span class="ic"><svg><use href="#${icons[(i+k*3)%icons.length]}"/></svg></span></span>`;o.appendChild(b)}});
+
+// the twist: every so often a bubble on screen pops into sparkles, then re-forms
+const popLayer=document.createElement('div');popLayer.className='pop-layer';document.body.appendChild(popLayer);
+const popOne=()=>{if(document.hidden)return;
+  const vis=$$('.bubble').filter(b=>{if(b.classList.contains('pop'))return false;const r=b.getBoundingClientRect();return r.top>40&&r.bottom<innerHeight-20&&r.left>10&&r.right<innerWidth-10});
+  if(!vis.length)return;const b=vis[Math.floor(Math.random()*vis.length)],r=b.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  b.classList.add('pop');
+  for(let i=0;i<10;i++){const sp=document.createElement('i');const ang=i/10*Math.PI*2+Math.random()*.4,dist=r.width*.55+Math.random()*34;
+    sp.style.cssText=`left:${cx}px;top:${cy}px;--x:${Math.cos(ang)*dist}px;--y:${Math.sin(ang)*dist}px;--sz:${6+Math.random()*9}px;--c:${i%3?'#582DAE':'#FFBD59'}`;popLayer.appendChild(sp);setTimeout(()=>sp.remove(),900)}
+  setTimeout(()=>{b.classList.remove('pop');b.classList.add('reform');setTimeout(()=>b.classList.remove('reform'),900)},1300)};
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(popOne,2200);
+
+// rising suds along the sides of the hero
+const suds=$('#suds');for(let i=0;i<16;i++){const d=document.createElement('i');const side=i%2?78+Math.random()*20:2+Math.random()*20;
+  d.style.cssText=`left:${side}%;--z:${6+Math.random()*14}px;animation-duration:${10+Math.random()*9}s;animation-delay:${-Math.random()*18}s;--sw:${(Math.random()*40-20).toFixed(0)}px`;suds.appendChild(d)}
+
+// gallery tickers (each set = 6 tiles; duplicated for a seamless loop)
+const g1=['booking-img-2','ba-100','about-neatnest-1','ba-96','ba-104','ba-102'], g2=['booking-img-1','ba-88','image-07','ba-98','ba-105','ba-101'];
+const fill=(el,arr)=>{el.innerHTML=[...arr,...arr,...arr].map(n=>`<div class="tile"><img src="assets/img/${n}.jpg" alt="NeatNest cleaning work"></div>`).join('')};
+fill($('#tk1'),g1);fill($('#tk2'),g2);
+
+// reveal on scroll + typed handwriting
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
+  if(t.classList.contains('typed')){const s=t.textContent;t.textContent='';t.style.visibility='visible';[...s].forEach((ch,i)=>setTimeout(()=>t.textContent+=ch,300+i*45));return}
+  t.classList.add('in');
+  t.querySelectorAll('.fg').forEach(c=>{const L=2*Math.PI*c.r.baseVal.value;c.style.strokeDashoffset=L*(1-c.dataset.v/100)})}),{threshold:.15});
+$$('.rv,.typed').forEach(el=>io.observe(el));
+$$('.fg').forEach(c=>{const L=2*Math.PI*c.r.baseVal.value;c.style.strokeDasharray=L;c.style.strokeDashoffset=L});
+
+// compare paragraph: words light up as you scroll
+const cmp=$('#cmpText');
+cmp.querySelectorAll('*').forEach(()=>{});
+(function wrap(node){[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim())f.append(w);else{const s=document.createElement('span');s.className='w';s.textContent=w;f.append(s)}});n.replaceWith(f)}else if(n.nodeType===1&&!n.classList.contains('toggle')&&n.tagName!=='BR')wrap(n)})})(cmp);
+const ws=[...cmp.querySelectorAll('.w')];
+
+// CSAT faces cycle
+let ei=4;setInterval(()=>{const e=$$('#emo span');e[ei].classList.remove('on');ei=(ei+1)%5;e[ei].classList.add('on')},1800);
+
+// bento slider
+const b2=[["Cleaners you can trust","Background-checked, trained and fully insured."],["Workplaces that shine","Corporate cleans that keep offices organised."],["Detail in every corner","Thorough cleans, from cupboards to skirting."]];
+let bi=0;const b2go=d=>{const ims=$$('#b2ph img');ims[bi].classList.remove('on');bi=(bi+d+3)%3;ims[bi].classList.add('on');$('#b2tx').innerHTML=`<h3 class="h4">${b2[bi][0]}</h3><p class="p">${b2[bi][1]}</p>`};
+$('#b2p').onclick=()=>b2go(-1);$('#b2n').onclick=()=>b2go(1);
+
+// industries vertical ticker
+const ind=['Homes & flats','Landlords & agents','Offices','Gyms & fitness','Salons','Restaurants','Retail & storage','Community groups'];
+$('#ind').innerHTML=[...ind,...ind].map(t=>`<div>${t}</div>`).join('');
+
+// projects slider
+const pt=$('#ptrack'),ps=$$('.proj');let pi=0;
+$('#pdots').innerHTML=ps.map((_,i)=>`<button aria-label="Slide ${i+1}"></button>`).join('');
+const pgo=i=>{pi=(i+ps.length)%ps.length;const w=ps[0].offsetWidth+20;pt.style.transform=`translateX(${-w*pi-ps[0].offsetWidth/2}px)`;ps.forEach((p,k)=>p.classList.toggle('on',k===pi));$$('#pdots button').forEach((b,k)=>b.classList.toggle('on',k===pi))};
+$$('#pdots button').forEach((b,i)=>b.onclick=()=>{pgo(i);clearInterval(pT);pT=setInterval(()=>pgo(pi+1),4500)});
+let pT=setInterval(()=>pgo(pi+1),4500);pgo(0);addEventListener('resize',()=>pgo(pi));
+
+// testimonials
+const rv=[["Called in the evening, Dipika came the next morning and did the most amazing job. My apartment looks like a new place!","Kareen Cook"],
+["I had two magnificent cleaners that made my cooker look brand new. I totally recommend this organisation.","Jenny Jones-Oram"],
+["Our cleaner arrived on time, understood the job and did a great job. Very reliable cleaning service.","Indra Sethuraman"],
+["A great job with a deep clean before moving into a property. The communication was good and quick.","Laura Hibberd"],
+["She quickly got on with it and has left me with a beautiful sparkling home. I highly recommend NeatNest.","Cilla Goldberger"],
+["Amrin is great! She cleans thoroughly and speedy. Very happy with the service. Will continue to use.","Hal Ab"]];
+const tt=$('#ttrack');tt.innerHTML=rv.map(r=>`<div class="t-card wrap"><div class="in"><p class="h4">${r[0]}</p><div class="t-foot"><span class="face"><img src="assets/img/google.svg" alt="Google"></span><span>${r[1]}</span><span class="p">- Google review</span><img class="stars" src="assets/ui/stars.svg" alt="5 stars"></div></div></div>`).join('');
+const tc=$$('.t-card');let ti=0;
+const tgo=i=>{ti=(i+tc.length)%tc.length;const w=tc[0].offsetWidth+40;const two=innerWidth>1300;tt.style.transform=`translateX(${two?-w*ti-w+20:-w*ti-tc[0].offsetWidth/2}px)`;tc.forEach((c,k)=>c.classList.toggle('on',two?(k===ti||k===ti+1):k===ti))};
+$('#tprev').onclick=()=>tgo(ti-1);$('#tnext').onclick=()=>tgo(Math.min(ti+1,tc.length-(innerWidth>1300?2:1)));tgo(0);addEventListener('resize',()=>tgo(ti));
+
+// FAQ accordion
+$$('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('open');$$('.qa').forEach(x=>x.classList.remove('open'));if(!o)q.classList.add('open')});
+
+// footer form → email
+$('#sub').onsubmit=e=>{e.preventDefault();location.href='mailto:hello@neatnestcleaners.uk?subject='+encodeURIComponent('Call back request')+'&body='+encodeURIComponent('Please call me back. My email: '+e.target[0].value)};
+
+// scroll-driven bits
+const onScroll=()=>{
+  const r=cmp.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));const n=Math.round(p*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
