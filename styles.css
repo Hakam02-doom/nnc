@@ -688,3 +688,25 @@ html,body{overflow-x:clip}
 @media (max-width:760px){.fan{transform:scale(.72)}.rings{transform:scale(.46)}}
 @media (max-width:1060px) and (min-width:761px){.proj{width:calc(100vw - 80px);height:auto;min-height:480px;grid-template-columns:1fr 1fr;gap:20px}.proj .r{min-height:440px}}
 @media (max-width:1060px){.faq-note,.ph-note{display:none}}
+
+/* ===== phone polish pass 2 ===== */
+@media (max-width:760px){
+  /* no orbiting rings, bubbles, suds or pops on phones */
+  .rings,.suds,.deco-ring,.pop-layer{display:none}
+  .hero{height:auto;padding-bottom:70px}
+  /* smaller gallery centre panel so the photos show around it */
+  .lens{width:200px;height:200px;margin-left:-100px;top:160px;padding:6px}
+  .lens-c{width:188px;height:188px}
+  .lens-w{width:184px;height:184px}
+  .lens-mk{height:26px}
+  .lens .h3{font-size:17px;line-height:21px;margin-top:8px;width:140px;letter-spacing:-.4px}
+  .lens .btn{margin-top:12px;height:32px;padding:0 14px;font-size:14px}
+  /* team photos in "Need a clean?": bigger and lifted */
+  .b3{min-height:300px}
+  .b3 .btn{margin-top:26px}
+  .fan{transform:scale(.8);bottom:26px}
+  /* end of tenancy case photo larger */
+  .b5{min-height:0;padding-bottom:20px}
+  .b5 .case{position:relative;left:auto;right:auto;bottom:auto;margin-top:18px;height:170px}
+}
+@media (max-width:760px){.gauge .label{letter-spacing:.8px;white-space:nowrap;font-size:11px}}
