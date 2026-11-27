@@ -725,4 +725,3 @@ html,body{overflow-x:clip}
 
 /* phones: plain soap bubbles only (no icon bubbles, no pops) */
 @media (max-width:760px){.m-bubbles,.pop-layer{display:none}.hero{padding-bottom:70px}.suds{display:block}.suds i{opacity:1}}
-@media (max-width:760px){.suds i{width:calc(var(--z) * 1.7);height:calc(var(--z) * 1.7);box-shadow:inset 0 0 0 1.2px rgba(88,45,174,.22)}}
