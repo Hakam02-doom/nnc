@@ -568,3 +568,11 @@ html,body{overflow-x:clip}
 .cmp-col.us .h4{color:var(--accent)}
 .cmp .us li{color:var(--ink);border-color:rgba(88,45,174,.16)}
 .cmp .us li svg{color:var(--accent)}
+
+/* comparison: medium purple — dark enough for white text, lighter than the brand purple */
+.cmp-col.us{background:linear-gradient(165deg,#8763D6 0%,#7A55D0 55%,#6E47C8 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 34px -20px rgba(88,45,174,.5);color:#fff}
+.cmp-col.us::before{background:radial-gradient(110% 55% at 100% 0%,rgba(255,189,89,.22),rgba(255,189,89,0) 60%)}
+.cmp-col.us .h4{color:#fff}
+.cmp .us li{color:#fff;border-color:rgba(255,255,255,.22)}
+.cmp .us li svg{color:var(--gold)}
+.cmp-col.us{background:linear-gradient(165deg,#805BD3 0%,#7651CE 55%,#6B44C6 100%)}
